@@ -34,7 +34,7 @@ Next.js отвечает за интерфейс и маршруты. Supabase A
 ## Деплой на Vercel
 
 1. Импортируйте Git-репозиторий в Vercel как проект Next.js.
-2. Добавьте обе переменные Supabase в нужное окружение Vercel, затем запустите деплой.
+2. Добавьте `NEXT_PUBLIC_SUPABASE_URL` и `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` в окружение Production проекта Vercel. Для сборки Production нужны обе переменные.
 3. Укажите опубликованный URL в настройке Site URL сервиса Supabase Auth и добавьте этот адрес в Redirect URLs.
 
 Перед деплоем можно выполнить `npm.cmd run typecheck` и `npm.cmd run build`.
